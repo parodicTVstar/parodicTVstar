@@ -7,7 +7,7 @@
 
 <div align="center">
 
-`This television is unfamously known for poetry ! Would you like to check out their poems ? Look in the document !` 
+`This superstar is unfamously known for poetry ! Would you like to check out their poems ? Look in the document !` 
 
 ` ↻ ◁ || ▷ ↺ `
 
