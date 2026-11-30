@@ -10,7 +10,17 @@
 [@KandiChann](https://github.com/KandiChann)
 [@null-prod](https://github.com/null-prod)
 
-also HI im a writer or poet or wtv you call it .
-doc over there has my poems . #readdat
+<div align="center">
+ 
+. . 「 ` Only if you promised me to shine forever . . ` 」. ✦ : .ᐟ 
+
+</div>
+
+<div align="center">
+
+$\color{#C5CEEFB3}\tiny{\textbf{**This television is unfamously known for poetry ! Would you like to check out their poems ? Look in the document !**}}$
+
+</div>
+
 
 </details>
