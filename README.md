@@ -18,7 +18,7 @@
 
 <div align="center">
 
-$\color{#C5CEEFB3}\tiny{\textbf{also PS . before anyone slimes me out , i seperate the game from the creator and do NOT take zeal or ren's side . i refuse to take an opinion on it }}$
+$\color{#C5CEEFB3}\tiny{\textbf{This television is unfamously known for poetry ! Would you like to check out their poems ? Look in the document ! }}$
 
 </div>
 
