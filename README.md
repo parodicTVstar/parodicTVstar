@@ -5,22 +5,12 @@
 <details>
  <summary></summary>
 
- oomfs !!!!!
-[@MonIdroc](https://github.com/MonIdroc)
-[@KandiChann](https://github.com/KandiChann)
-[@null-prod](https://github.com/null-prod)
-
-<div align="center">
- 
-. . 「 ` Only if you promised me to shine forever . . ` 」. ✦ : .ᐟ 
-
-</div>
-
 <div align="center">
 
-$\color{#C5CEEFB3}\tiny{\textbf{This television is unfamously known for poetry ! Would you like to check out their poems ? Look in the document ! }}$
+`This television is unfamously known for poetry ! Would you like to check out their poems ? Look in the document !` 
+
+` ↻ ◁ || ▷ ↺ `
 
 </div>
-
 
 </details>
