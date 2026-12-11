@@ -6,6 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=true&width=435&lines=%60%60+Dreams+are+real+to+the+one+who's+dreaming+them+.+%60%60)](https://git.io/typing-svg)
 
+<a href="https://hits.sh/Github.com/parodicTVstar/"><img alt="Hits" src="https://hits.sh/Github.com/parodicTVstar.svg?view=today-total&label=.%F0%96%A5%94%20%DD%81%20%CB%96%20TIMES%20GONE%20LIVE%20%3A&color=355EA4"/></a>
 </div>
 
 <div align="left">
