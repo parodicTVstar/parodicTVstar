@@ -20,20 +20,20 @@
 
 <div align="center">
 
-<img width="112" height="73" alt="1000008075" src="https://github.com/user-attachments/assets/628ebf97-d16c-41e4-8367-7d998e040d76" />
+<img width="212" height="140" alt="1000008075" src="https://github.com/user-attachments/assets/628ebf97-d16c-41e4-8367-7d998e040d76" />
 
 </div>
 
 <div align="right">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=false&width=435&lines=%E2%8B%86.%E0%B3%83%E0%BF%94*%3A%EF%BD%A5+Malomasc+.+Nonbinary+.+Aroace+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=false&width=300&lines=%E2%8B%86.%E0%B3%83%E0%BF%94*%3A%EF%BD%A5+Malomasc+.+Nonbinary+.+Aroace+" alt="Typing SVG" /></a>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=false&width=435&lines=%E2%A4%B7+%E3%82%9BThey+%2F+He+%E3%80%90+any+pronouns+%E3%80%91+%CB%8E%CB%8A%CB%97" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=false&width=300&lines=%E2%A4%B7+%E3%82%9BThey+%2F+He+%E3%80%90+any+pronouns+%E3%80%91+%CB%8E%CB%8A%CB%97" alt="Typing SVG" /></a>
 
 </div>
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=false&width=435&lines=%F0%9D%84%9E%E2%A8%BE%F0%93%8D%A2%D6%B4%E0%BB%8B+Proud+writer+%2F+poet+of+2+years+!+%F0%9F%83%9F%F0%9F%83%8F%EF%B8%8E" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=false&width=300&lines=%F0%9D%84%9E%E2%A8%BE%F0%93%8D%A2%D6%B4%E0%BB%8B+Proud+writer+%2F+poet+of+2+years+!+%F0%9F%83%9F%F0%9F%83%8F%EF%B8%8E" alt="Typing SVG" /></a>
 
 </div>
