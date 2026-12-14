@@ -38,6 +38,6 @@
 
 $\color{#2a4d8b}\small{\textbf{ poems }}$
 $\color{#213f74}\small{\textbf{ in }}$
-$\color{#17315e}\small{\textbf{ doc ! }}$
-
+$\color{#17315e}\small{\textbf{ parodicallywrittensorrow }}$
+$\color{#13294f}\small{\textbf{ strawpage ! }}$
 </div>
