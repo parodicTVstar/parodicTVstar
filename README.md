@@ -36,4 +36,8 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=false&width=300&lines=%F0%9D%84%9E%E2%A8%BE%F0%93%8D%A2%D6%B4%E0%BB%8B+Proud+writer+%2F+poet+of+2+years+!+%F0%9F%83%9F%F0%9F%83%8F%EF%B8%8E" alt="Typing SVG" /></a>
 
+$\color{#355EA4}\small{\textbf{ poems }}$
+$\color{#2f518c}\small{\textbf{ in }}$
+$\color{#213e71}\small{\textbf{ doc ! }}$
+
 </div>
