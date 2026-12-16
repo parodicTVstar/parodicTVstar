@@ -14,7 +14,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=false&width=435&lines=%E2%98%85%E0%BF%90%E0%BF%94+INTP+.+Sx+%2F+SP4+%E1%AF%93%E2%98%85" alt="Typing SVG" /></a>
 
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=false&width=435&lines=%F0%96%A4%90%E2%AD%92%E0%B9%8B%E0%A3%AD+%E2%AD%91Fictionkins+%3A+Mr+Puzzles+%2C+P.AI.nter+%2C+TCO" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=355EA4&repeat=false&width=499&lines=%F0%96%A4%90%E2%AD%92%E0%B9%8B%E0%A3%AD+%E2%AD%91Fictionkins+%3A+Mr+Puzzles+%2C+P.AI.nter+%2C+TCO+%2C+Spiderman+%28+BND+%29" alt="Typing SVG" /></a>
 
 </div>
 
