@@ -35,6 +35,8 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=a33434&repeat=false&width=300&lines=%F0%9D%84%9E%E2%A8%BE%F0%93%8D%A2%D6%B4%E0%BB%8B+Proud+writer+%2F+poet+of+2+years+!+%F0%9F%83%9F%F0%9F%83%8F%EF%B8%8E" alt="Typing SVG" /></a>
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&pause=1000&color=a33434&repeat=false&width=450&lines=VVERYY+big+about+poetry+.+DO+TALK+TO+ME+ABOUT+IT" alt="Typing SVG" /></a>
+
 $\color{#8c2a2a}\small{\textbf{ poems }}$
 $\color{#732020}\small{\textbf{ in }}$
 $\color{#5e1717}\small{\textbf{ parodicallywrittensorrow }}$
